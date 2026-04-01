@@ -1,0 +1,20 @@
+# =============================================
+#  Fichiers à NE PAS envoyer sur GitHub
+# =============================================
+
+# Fichier de config avec le token secret — JAMAIS sur GitHub !
+.env
+
+# Dossiers Python inutiles
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Fichiers système Windows
+Thumbs.db
+desktop.ini
